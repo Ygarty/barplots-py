@@ -1,4 +1,8 @@
 """
+Best version so far: 25/07/2026
+Gets the file path and does the rest automatically. 
+Run once, then edit varaibles for the rest
+
 Master Barplot Script
 Generates one bar plot per variable + a stats summary CSV.
 pip install pandas matplotlib scipy statsmodels scikit-posthocs pingouin
